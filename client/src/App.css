@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+@theme {
+  --color-dark-bg: #091413;
+  --color-dark-button : #408A71;
+  --color-dark-button-text : #ffffff;
+  --color-dark-button-hover : #285A48;
+  --color-dark-text: #ffffff;
+
+  --color-light-bg: #F4F7F6;
+  --color-light-button: #408A71;
+  --color-light-button-text: #ffffff;
+  --color-light-button-hover: #336E5A;
+  --color-light-text: #091413;
+}
